@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+body {
+  background-color: black;
+}
+.container {
+  max-width: 1340px;
+  width: 100%;
+  margin-inline: auto;
+  padding: 0 20px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+.header-nav {
+  display: flex;
+  gap: 50px;
+  margin-left: 440px;
+  a {
+    font-size: 18px;
+    font-weight: 550;
+    color: white;
+  }
+  a:focus {
+    color: red;
+  }
+}
+.header-end {
+  width: 200px;
+  height: 55px;
+  font-weight: 550;
+  font-size: 18px;
+  border: none;
+  background-color: #ee8313;
+  a {
+    color: white;
+  }
+  a:focus {
+    color: red;
+  }
+}
+.section1 {
+  margin-top: 130px;
+  display: flex;
+  margin-left: 280px;
+  /* justify-content: space-around; */
+  gap: 350px;
+  .section-nav {
+    margin-top: 65px;
+
+    h1 {
+      font-size: 63px;
+      color: white;
+    }
+    .p1 {
+      font-size: 20px;
+      margin-top: 50px;
+      color: white;
+    }
+  }
+}
+
+.but {
+  margin-top: 40px;
+  .a1 {
+    width: 120px;
+    height: 48px;
+    font-size: 18px;
+    font-weight: 550;
+    border: none;
+    background-color: #ee8313;
+    a {
+      color: white;
+    }
+  }
+
+  .a2 {
+    height: 48px;
+    width: 200px;
+    font-size: 18px;
+    font-weight: 550;
+    margin-left: 30px;
+    border-color: #ee8313;
+    /* border: none; */
+    a {
+      color: #ee8313;
+    }
+  }
+}
+.pal {
+  margin-top: 50px;
+  display: flex;
+  gap: 30px;
+
+  .w1 {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+    .q1 {
+      font-size: 20px;
+      margin-left: 15px;
+      margin-top: 10px;
+      color: white;
+    }
+  }
+  .w2 {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+    .q2 {
+      font-size: 20px;
+      margin-left: 15px;
+      margin-top: 10px;
+      color: white;
+    }
+  }
+}
+.section-end {
+  width: 600px;
+  height: 500px;
+  background-color: rgba(245, 222, 179, 0.103);
+  position: relative;
+  .img2 {
+    position: absolute;
+    right: 0;
+  }
+}
+center {
+  margin-top: 200px;
+  color: white;
+  .center {
+    font-size: 60px;
+  }
+}
+.section-nav2 {
+  margin-top: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  /* background-color: aqua; */
+  .img3 {
+    width: 650px;
+    height: 600px;
+  }
+}
+.section-nav3 {
+  margin-top: 80px;
+  display: flex;
+  gap: 40px;
+
+  .red {
+    .img4 {
+      width: 420px;
+      height: 400px;
+    }
+    .im4 {
+      margin-top: 40px;
+      color: #ffffff;
+      font-size: 20px;
+      p {
+        margin-top: 50px;
+      }
+    }
+  }
+}
+
+.Car-cities {
+  margin-top: 100px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  .city {
+    background-color: #171717;
+    height: 540px;
+    .img5 {
+      width: 426px;
+      height: 280px;
+    }
+  }
+}
+.text {
+  .H2 {
+    color: #ffffff;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 25px;
+  }
+  p {
+    color: #ffffffa1;
+    margin-top: 20px;
+    margin-left: 26px;
+    font-size: 20px;
+  }
+}
+.text2 {
+  display: flex;
+  gap: 20px;
+
+  margin-top: 30px;
+  .svg {
+    height: 0;
+    margin-left: 26px;
+  }
+  .text3 {
+    h2 {
+      color: #ffffff;
+      font-size: 18px;
+    }
+  }
+}
+.par {
+  color: #ee8313;
+  margin-top: 30px;
+  margin-left: 27px;
+}
+.img6 {
+  width: 1340px;
+  margin-top: 30px;
+}
+#footer {
+  margin-top: 100px;
+  background-color: #1f1905;
+}
+.footer {
+  padding: 50px;
+  display: flex;
+  justify-content: space-between;
+  .blok1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 16px;
+    color: #ffffff;
+  }
+  .blok2 {
+    margin-top: 60px;
+    p {
+      color: #ffffffde;
+      font-size: 20px;
+    }
+  }
+}
+.BL2 {
+  display: flex;
+  gap: 80px;
+  color: #ffffff;
+  .bl1 {
+    font-size: 15px;
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .bl2 {
+    font-size: 15px;
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .bl3 {
+    font-size: 15px;
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+.end {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  background-color: #ee8313;
+  height: 68px;
+}
